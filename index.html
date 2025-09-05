@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en" dir="ltr"> 
+<head> 
+  <meta charset="utf-8"> 
+  <title>Memory Card Game</title> 
+  <link rel="stylesheet" href="style.css"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+</head> 
+<body> 
+  <div class="wrapper"> 
+    <h2 class="game-title">🃏 Memory Card Game</h2>
+
+    <div class="stats">
+      <div class="stat-box">
+        <span id="timer">⏱ 0s</span>
+      </div>
+      <div class="stat-box">
+        <span id="moves">👣 Moves: 0</span>
+      </div>
+      <div class="stat-box">
+        <span id="score">⭐ Score: 0</span>
+      </div>
+    </div>
+
+    <!-- <button id="startBtn">▶ Start Game</button> -->
+    <div id="resultCard" class="result-card hidden">
+      <h2 id="resultMessage">Game Over!</h2>
+      <p id="finalStats"></p>
+      <small>Press Enter or Tap to Restart</small>
+    </div>
+    <ul class="cards"> 
+      <!-- Cards layout (same 16 cards) -->
+      <li class="card"> 
+        <div class="view front-view"> 
+          <img src="images/que_icon.svg" alt="icon"> 
+        </div> 
+        <div class="view back-view"> 
+          <img src="images/img-1.png" alt="card-img"> 
+        </div> 
+      </li> 
+      <li class="card"> 
+        <div class="view front-view"> 
+          <img src="images/que_icon.svg" alt="icon"> 
+        </div> 
+        <div class="view back-view"> 
+          <img src="images/img-6.png" alt="card-img"> 
+        </div> 
+      </li> 
+      <li class="card"> 
+        <div class="view front-view"> 
+          <img src="images/que_icon.svg" alt="icon"> 
+        </div> 
+        <div class="view back-view"> 
+          <img src="images/img-3.png" alt="card-img"> 
+        </div> 
+      </li> 
+      <li class="card"> 
+        <div class="view front-view"> 
+          <img src="images/que_icon.svg" alt="icon"> 
+        </div> 
+        <div class="view back-view"> 
+          <img src="images/img-2.png" alt="card-img"> 
+        </div> 
+      </li> 
+      <li class="card"> 
+        <div class="view front-view"> 
+          <img src="images/que_icon.svg" alt="icon"> 
+        </div> 
+        <div class="view back-view"> 
+          <img src="images/img-1.png" alt="card-img"> 
+        </div> 
+      </li> 
+      <li class="card"> 
+        <div class="view front-view"> 
+          <img src="images/que_icon.svg" alt="icon"> 
+        </div> 
+        <div class="view back-view"> 
+          <img src="images/img-5.png" alt="card-img"> 
+        </div> 
+      </li> 
+      <li class="card"> 
+        <div class="view front-view"> 
+          <img src="images/que_icon.svg" alt="icon"> 
+        </div> 
+        <div class="view back-view"> 
+          <img src="images/img-2.png" alt="card-img"> 
+        </div> 
+      </li> 
+      <li class="card"> 
+        <div class="view front-view"> 
+          <img src="images/que_icon.svg" alt="icon"> 
+        </div> 
+        <div class="view back-view"> 
+          <img src="images/img-6.png" alt="card-img"> 
+        </div> 
+      </li> 
+      <li class="card"> 
+        <div class="view front-view"> 
+          <img src="images/que_icon.svg" alt="icon"> 
+        </div> 
+        <div class="view back-view"> 
+          <img src="images/img-3.png" alt="card-img"> 
+        </div> 
+      </li> 
+      <li class="card"> 
+        <div class="view front-view"> 
+          <img src="images/que_icon.svg" alt="icon"> 
+        </div> 
+        <div class="view back-view"> 
+          <img src="images/img-4.png" alt="card-img"> 
+        </div> 
+      </li> 
+      <li class="card"> 
+        <div class="view front-view"> 
+          <img src="images/que_icon.svg" alt="icon"> 
+        </div> 
+        <div class="view back-view"> 
+          <img src="images/img-5.png" alt="card-img"> 
+        </div> 
+      </li> 
+      <li class="card"> 
+        <div class="view front-view"> 
+          <img src="images/que_icon.svg" alt="icon"> 
+        </div> 
+        <div class="view back-view"> 
+          <img src="images/img-4.png" alt="card-img"> 
+        </div> 
+      </li> 
+      <li class="card"> 
+        <div class="view front-view"> 
+          <img src="images/que_icon.svg" alt="icon"> 
+        </div> 
+        <div class="view back-view"> 
+          <img src="images/img-7.png" alt="card-img"> 
+        </div> 
+      </li> 
+      <li class="card"> 
+        <div class="view front-view"> 
+          <img src="images/que_icon.svg" alt="icon"> 
+        </div> 
+        <div class="view back-view"> 
+          <img src="images/img-7.png" alt="card-img"> 
+        </div> 
+      </li> 
+      <li class="card"> 
+        <div class="view front-view"> 
+          <img src="images/que_icon.svg" alt="icon"> 
+        </div> 
+        <div class="view back-view"> 
+          <img src="images/img-8.png" alt="card-img"> 
+        </div> 
+      </li> 
+      <li class="card"> 
+        <div class="view front-view"> 
+          <img src="images/que_icon.svg" alt="icon"> 
+        </div> 
+        <div class="view back-view"> 
+          <img src="images/img-8.png" alt="card-img"> 
+        </div> 
+      </li> 
+    </ul> 
+  </div> 
+  <script src="script.js"></script> 
+</body>
+</html>
